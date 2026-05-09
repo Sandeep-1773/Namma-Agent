@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "NammaAction",
+    "slug": "namma-action",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "NammaAction needs access to your camera to take photos of civic issues.",
+        "NSLocationWhenInUseUsageDescription": "NammaAction needs access to your location to map reported issues."
+      }
+    },
+    "android": {
+      "package": "com.namma.action.app",
+      "config": {
+        "googleMaps": {
+          "apiKey": "YOUR_GOOGLE_MAPS_API_KEY_HERE"
+        }
+      },
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-mail-composer"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "89fee8d4-d7d0-4456-b5f5-b57acaed955c"
+      }
+    }
+  }
+}

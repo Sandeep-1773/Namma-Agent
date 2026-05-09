@@ -1,0 +1,51 @@
+# NammaAction Project Requirements
+# This file tracks the dependencies, tools, and environmental requirements for the whole project.
+
+## General Prerequisites
+- Node.js (v20+)
+- Python (v3.10+)
+- Android Emulator (Optional, for mobile testing)
+
+## Backend Requirements (FastAPI)
+Located in `backend/requirements.txt`.
+Key dependencies:
+- fastapi==0.115.14
+- uvicorn==0.34.3
+- google-genai==2.0.0 (For Gemini AI integration)
+- pydantic==2.11.7
+- python-multipart==0.0.20
+- python-dotenv==1.0.1
+- bcrypt==4.2.0 (For password hashing)
+- pytest==8.3.5
+- httpx==0.28.1
+
+## Frontend Requirements (Expo / React Native)
+Located in `frontend/package.json`.
+Key dependencies:
+- react-native
+- expo
+- @react-native-async-storage/async-storage
+- expo-clipboard
+- expo-image-picker
+- expo-location
+- react-native-maps
+
+## Environment Variables (.env files)
+
+### Backend (`backend/.env`)
+- `GEMINI_API_KEY`: Required for AI features (Civic Drafts, Scheme Checklists). Fallbacks to a hardcoded key if not provided.
+- `ALLOW_ORIGINS`: Optional. Comma-separated CORS origins. Defaults to allow all (`*`).
+
+### Frontend (`frontend/.env`)
+- `EXPO_PUBLIC_API_BASE_URL`: Defines where the backend is located.
+  - Emulator: `http://10.0.2.2:8001`
+  - Local browser: `http://127.0.0.1:8001`
+  - Real Device: `http://<YOUR_LOCAL_IP>:8001`
+
+## Running the App
+- A Windows helper script `run.bat` is available in the root folder to start both frontend and backend easily.
+- A `fix_firewall.bat` script is available to open port 8001 on Windows so external devices (like emulators and phones) can reach the backend.
+
+## Roadmap & Notes
+- JSON file storage is currently used for complaints, users, and tokens (`backend/*.json`). In the future, this should be migrated to PostgreSQL or SQLite.
+- Extended user profiles now track Worker Type, Aadhaar, Phone, and Email.

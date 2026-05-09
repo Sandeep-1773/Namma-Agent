@@ -1,0 +1,12 @@
+{
+  "testuser": {
+    "username": "testuser",
+    "password": "$2b$12$jMrlolMeMPSim0xZnh6my.xARbnH9LoOTDTNo.3iqTYIEqKx49/8a",
+    "created_at": "2026-05-08T09:47:35.089740+00:00"
+  },
+  "Candy": {
+    "username": "Candy",
+    "password": "$2b$12$Uenhh2TYXW9jF.CiWlx.l.YLieAKseCPA.WGXzu5xm5hOy2uz5e/W",
+    "created_at": "2026-05-08T10:26:07.533375+00:00"
+  }
+}

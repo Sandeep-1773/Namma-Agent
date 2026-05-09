@@ -1,0 +1,26 @@
+NAMMAACTION TECH STACK
+
+FRONTEND:
+- React Native (Expo SDK 50)
+- Navigation: Custom Swipeable Page System (PagingEnabled)
+- Maps: Leaflet.js via React Native WebView
+- UI System: Custom Glassmorphism Stylesheet (Vanilla CSS-in-JS)
+- Haptics: expo-haptics
+- Notifications: expo-notifications (Configured for Civic Alerts)
+- Images: expo-image-picker / expo-camera
+- Offline Storage: @react-native-async-storage/async-storage
+- Networking: Native Fetch API
+
+BACKEND:
+- Framework: FastAPI (Python 3.10+)
+- Server: Uvicorn
+- AI Intelligence: Groq Cloud API (Llama 4 Scout Model)
+- Networking: Httpx (Async HTTP Client)
+- Environment: Python-dotenv
+
+DEVOPS & TOOLS:
+- Bundler: Metro
+- Build: EAS (Expo Application Services)
+- Version Control: Git / GitHub
+- Network Tunneling: Expo Tunnel (ngrok)
+- Runner Script: run.bat (Multi-mode LAN/Tunnel starter)
